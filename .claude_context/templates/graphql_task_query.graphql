@@ -1,0 +1,8 @@
+query GetTasks($projectId: uuid!) {
+  tasks(where: { project_id: { _eq: $projectId } }, order_by: { created_at: desc }) {
+    id
+    title
+    status
+    created_at
+  }
+}
